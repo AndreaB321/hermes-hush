@@ -41,6 +41,7 @@ import {
 import { jsx, jsxs } from "react/jsx-runtime";
 
 const ID = "hush";
+const VERSION = "1.0.0";
 const KEY = Symbol.for("hermes.plugin.hush");
 const LEGACY_PREFIX = "hermes.plugin.sound-volume."; // settings saved by the pre-release name
 const WRAP_VER = 3; // bump when the connect wrapper changes (hot reload over an older one)
@@ -961,6 +962,7 @@ export function migrateLegacy(win, storage) {
 export default {
 	id: ID,
 	name: "Hush",
+	version: VERSION,
 	description: "Volume, quiet hours and focus rules for Hermes's own sounds.",
 	register(ctx) {
 		const win = globalThis.window;

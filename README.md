@@ -25,7 +25,7 @@ Hush changes only those cues. The radio, spoken replies (TTS), the microphone an
 ## Install
 
 1. Create the folder `~/.hermes/desktop-plugins/hush/` on the computer that runs Hermes Desktop.
-2. Copy `plugin.js` from this repository into it.
+2. Download `plugin.js` from the [latest release](https://github.com/AndreaB321/hermes-hush/releases/latest) (or copy it from this repository) into it.
 3. Restart Hermes Desktop (or use **Reload desktop plugins**).
 4. Open **Settings ▸ Plugins ▸ Hush**. The chip appears in the status bar; right-click the bar to hide or show it.
 
@@ -52,6 +52,15 @@ Built for Hermes Desktop with the current (portal) interface on macOS; the class
 ## Credits
 
 The artwork is an original illustration inspired by Nous Research's Nous Girl. Hush is not affiliated with or endorsed by Nous Research.
+
+## Changelog
+
+### 1.0.0
+
+First release.
+
+- Volume from 25% to 800% with a soft limiter, mute, quiet hours, focus rule, status bar chip and settings page.
+- Only Hermes's synthesised cues are changed. Spoken replies (TTS) are no longer boosted: before this release they were amplified with the cues and could distort.
 
 ## License
 
