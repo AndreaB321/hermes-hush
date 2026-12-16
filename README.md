@@ -33,7 +33,7 @@ To uninstall, delete the folder and restart Hermes Desktop. Sounds return to the
 
 ## How it works
 
-Hermes builds its cues with the Web Audio API. Hush wraps `AudioNode.prototype.connect` so that a cue on its way to the speakers passes through an extra gain stage and a soft-clip stage first. Audio contexts that carry media (the radio, the microphone, spoken replies) are recognised and never changed.
+Hermes builds its cues with the Web Audio API. Hush wraps `AudioNode.prototype.connect` so that a cue on its way to the speakers passes through an extra gain stage and a soft-clip stage first. Only an audio context that plays synthesised cues (it connects an oscillator or a reverb) is changed. Spoken replies play recorded audio in contexts of their own and are never changed, and neither are contexts that carry media (the radio, the microphone).
 
 Settings are stored with the plugin storage API in the renderer's local storage. Hush makes no network calls, starts no processes, reads no files and collects no telemetry.
 
