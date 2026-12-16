@@ -24,12 +24,19 @@ Hush changes only those cues. The radio, spoken replies (TTS), the microphone an
 
 ## Install
 
-1. Create the folder `~/.hermes/desktop-plugins/hush/` on the computer that runs Hermes Desktop.
-2. Download `plugin.js` from the [latest release](https://github.com/AndreaB321/hermes-hush/releases/latest) (or copy it from this repository) into it.
-3. Restart Hermes Desktop (or use **Reload desktop plugins**).
-4. Open **Settings ▸ Plugins ▸ Hush**. The chip appears in the status bar; right-click the bar to hide or show it.
+On macOS or Linux, run this in a terminal on the computer that runs Hermes Desktop:
 
-To uninstall, delete the folder and restart Hermes Desktop. Sounds return to their original volume.
+```sh
+curl -fsSL https://raw.githubusercontent.com/AndreaB321/hermes-hush/main/install.sh | sh
+```
+
+It downloads `plugin.js` from the latest release, checks its SHA-256 against the one published with the release, and puts it in `~/.hermes/desktop-plugins/hush/` (or under `$HERMES_HOME` if set). Run the same command again to update; the previous copy is kept as `~/.hermes/desktop-plugins/hush-plugin.js.bak`. To install a given release, add `-s -- --version 1.0.0` after `sh`.
+
+Then restart Hermes Desktop (or use **Reload desktop plugins**) and open **Settings ▸ Plugins ▸ Hush**. The chip appears in the status bar; right-click the bar to hide or show it.
+
+To install by hand (or on Windows), create the folder `~/.hermes/desktop-plugins/hush/` and put `plugin.js` from the [latest release](https://github.com/AndreaB321/hermes-hush/releases/latest) in it.
+
+To uninstall, run `curl -fsSL https://raw.githubusercontent.com/AndreaB321/hermes-hush/main/install.sh | sh -s -- --uninstall` (or delete the folder) and restart Hermes Desktop. Sounds return to their original volume.
 
 ## How it works
 
@@ -54,6 +61,10 @@ Built for Hermes Desktop with the current (portal) interface on macOS; the class
 The artwork is an original illustration inspired by Nous Research's Nous Girl. Hush is not affiliated with or endorsed by Nous Research.
 
 ## Changelog
+
+### Unreleased
+
+- `install.sh`: one-line install, update and uninstall on macOS and Linux, with a checksum check.
 
 ### 1.0.0
 
